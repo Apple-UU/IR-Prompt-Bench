@@ -295,13 +295,16 @@ code {
 /* Section 1: AA Ranked Bar Table */
 .aa-board-wrap {
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
   border: 1px solid var(--border);
   border-radius: 10px;
+  background: var(--surface);
 }
 
 .aa-board {
   width: 100%;
-  border-collapse: collapse;
+  border-collapse: separate;
+  border-spacing: 0;
   font-size: 0.87rem;
 }
 .aa-board thead th {
@@ -1641,4 +1644,215 @@ code {
 }
 .aa-catalog-drawer .aa-dual-case-col {
   background: var(--surface);
+}
+
+
+/* Model Logos & Sticky Column Bugfix + Mobile Responsive Polish */
+.aa-model-logo {
+  flex: none;
+  display: inline-block;
+  vertical-align: middle;
+}
+.aa-model-logo-fallback {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 5px;
+  color: #ffffff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.aa-model-card-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-width: 0;
+}
+.aa-model-logo-badge {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  display: inline-grid;
+  place-items: center;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+.aa-model-panel-head h3 {
+  line-height: 1.25;
+}
+
+/* Fix sticky first column opacity, borders, and stacking in ALL .aa-board tables (incl. correlation matrix) */
+.aa-board thead th.aa-sticky-col {
+  position: sticky;
+  left: 0;
+  z-index: 4;
+  background: #f8fafc;
+  border-right: 1px solid var(--border);
+  box-shadow: 4px 0 8px -4px rgba(15, 23, 42, 0.08);
+}
+.aa-board tbody td.aa-sticky-col {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+  box-shadow: 4px 0 8px -4px rgba(15, 23, 42, 0.08);
+}
+.aa-board tbody tr:hover td.aa-sticky-col {
+  background: #f8fafc;
+}
+.aa-board tbody tr.is-focused-row td.aa-sticky-col {
+  background: #eff6ff;
+}
+
+.aa-corr-table th.aa-sticky-col,
+.aa-corr-table td.aa-sticky-col {
+  min-width: 156px;
+  white-space: nowrap;
+}
+.aa-corr-table thead th.col-num .aa-th-model {
+  justify-content: flex-end;
+}
+
+/* Matrix sticky column touch smoothness */
+.aa-matrix-wrap {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Mobile Optimization (phones <= 640px) */
+@media (max-width: 640px) {
+  .aa-topbar-inner {
+    height: auto;
+    min-height: 52px;
+    padding: 0.45rem 0;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+  .aa-nav {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+  .aa-nav::-webkit-scrollbar {
+    display: none;
+  }
+  .aa-nav button {
+    font-size: 0.8rem;
+    padding: 0.34rem 0.62rem;
+  }
+
+  .aa-main {
+    padding: 1.15rem 0 2.25rem;
+    gap: 0.95rem;
+  }
+  .aa-hero h1 {
+    font-size: 1.4rem;
+  }
+  .aa-method-note {
+    font-size: 0.8rem;
+    line-height: 1.6;
+  }
+  .aa-method-note code {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  .aa-card {
+    padding: 0.95rem 0.85rem;
+    border-radius: 12px;
+  }
+  .aa-card-head {
+    gap: 0.45rem 0.75rem;
+    margin-bottom: 0.8rem;
+  }
+  .aa-sample-badge,
+  .aa-meta-pill {
+    font-size: 0.72rem;
+    white-space: normal;
+  }
+
+  .aa-variant-bar {
+    padding: 0.55rem 0.6rem;
+    gap: 0.55rem;
+  }
+  .aa-variant-tabs {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .aa-variant-tabs button {
+    justify-content: center;
+    padding: 0.38rem 0.25rem;
+    font-size: 0.76rem;
+  }
+  .aa-tier-legend {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .aa-controls {
+    gap: 0.55rem;
+    margin-bottom: 0.85rem;
+  }
+  .aa-scope-inline {
+    width: 100%;
+  }
+  .aa-scope-btn {
+    flex: 1 1 auto;
+    text-align: center;
+    font-size: 0.79rem;
+    padding: 0.38rem 0.55rem;
+  }
+  .aa-case-select {
+    order: 3;
+    min-width: 0;
+    width: 100%;
+  }
+  .aa-controls > .aa-segmented {
+    width: 100%;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+  }
+  .aa-controls > .aa-segmented button {
+    text-align: center;
+  }
+
+  .aa-board {
+    font-size: 0.8rem;
+  }
+  .aa-board thead th,
+  .aa-board tbody td {
+    padding: 0.52rem 0.55rem;
+  }
+  .col-theory {
+    min-width: 118px;
+  }
+  .aa-corr-table th.aa-sticky-col,
+  .aa-corr-table td.aa-sticky-col {
+    min-width: 132px;
+    max-width: 146px;
+  }
+  .aa-corr-table .aa-th-model {
+    gap: 0.32rem;
+    font-size: 0.77rem;
+  }
+  .aa-corr-chip {
+    min-width: 3rem;
+    font-size: 0.75rem;
+    padding: 0.18rem 0.35rem;
+  }
+  .aa-panel-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+  .aa-catalog-pills button {
+    padding: 0.28rem 0.48rem;
+    font-size: 0.74rem;
+  }
 }

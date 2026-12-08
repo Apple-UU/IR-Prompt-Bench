@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { getVariantData, spearmanMap } from './ingest'
+import { ModelLogo } from './ModelLogo'
 import { tier } from './stats'
 import type { BenchmarkRuns, BenchmarkVariantData, Case, Domain, ModelRunSummary, PromptVariantKey } from './types'
 
@@ -118,7 +119,7 @@ export function BenchmarkApp({ domain, runs }: { domain: Domain; runs: Benchmark
   const [catalogCaseId, setCatalogCaseId] = useState<string>('A1')
   const [panelScope, setPanelScope] = useState<PanelScope>('overall')
   const [scopeNotice, setScopeNotice] = useState('')
-  const [panelLayout, setPanelLayout] = useState<PanelLayout>('matrix')
+  const [panelLayout, setPanelLayout] = useState<PanelLayout>('cards')
   const [focusedTheory, setFocusedTheory] = useState<string | null>(null)
 
   const [baselineSortCol, setBaselineSortCol] = useState<BaselineSortCol>('table3')
@@ -445,7 +446,12 @@ export function BenchmarkApp({ domain, runs }: { domain: Domain; runs: Benchmark
               <tr>
                 <th className="aa-sticky-col">模型</th>
                 {vModels.map(m => (
-                  <th key={m.model_id} className="col-num">{m.display_name}</th>
+                  <th key={m.model_id} className="col-num">
+                    <div className="aa-th-model">
+                      <ModelLogo modelId={m.model_id} displayName={m.display_name} color={m.color} size={15} />
+                      <span>{m.display_name}</span>
+                    </div>
+                  </th>
                 ))}
                 <th className="col-num col-paper-sep">
                   <button
@@ -465,7 +471,7 @@ export function BenchmarkApp({ domain, runs }: { domain: Domain; runs: Benchmark
                   <tr key={rowM.model_id}>
                     <td className="aa-sticky-col">
                       <div className="aa-th-model">
-                        <span className="aa-model-dot" style={{ background: rowM.color }} />
+                        <ModelLogo modelId={rowM.model_id} displayName={rowM.display_name} color={rowM.color} size={16} />
                         <strong>{rowM.display_name}</strong>
                       </div>
                     </td>
@@ -655,17 +661,17 @@ export function BenchmarkApp({ domain, runs }: { domain: Domain; runs: Benchmark
               <div className="aa-segmented" role="group" aria-label="版式切换">
                 <button
                   type="button"
-                  className={panelLayout === 'matrix' ? 'is-active' : ''}
-                  onClick={() => setPanelLayout('matrix')}
-                >
-                  表格
-                </button>
-                <button
-                  type="button"
                   className={panelLayout === 'cards' ? 'is-active' : ''}
                   onClick={() => setPanelLayout('cards')}
                 >
                   模型卡片
+                </button>
+                <button
+                  type="button"
+                  className={panelLayout === 'matrix' ? 'is-active' : ''}
+                  onClick={() => setPanelLayout('matrix')}
+                >
+                  表格
                 </button>
               </div>
             ) : (
@@ -820,7 +826,7 @@ export function BenchmarkApp({ domain, runs }: { domain: Domain; runs: Benchmark
                       {pairedModels.map(pm => (
                         <th key={pm.model_id} className="col-model-head">
                           <div className="aa-th-model">
-                            <span className="aa-model-dot" style={{ background: pm.color }} />
+                            <ModelLogo modelId={pm.model_id} displayName={pm.display_name} color={pm.color} size={16} />
                             <span>{pm.display_name}</span>
                           </div>
                           <div className="aa-th-sub">原文 / 简化</div>
@@ -899,7 +905,7 @@ export function BenchmarkApp({ domain, runs }: { domain: Domain; runs: Benchmark
                       return (
                         <div key={pm.model_id} className="aa-rationale-card">
                           <div className="aa-model-tile-head">
-                            <span className="aa-model-dot" style={{ background: pm.color }} />
+                            <ModelLogo modelId={pm.model_id} displayName={pm.display_name} color={pm.color} size={16} />
                             <strong>{pm.display_name}</strong>
                             <span className="aa-case-tag">
                               原文第 {oItem?.rank ?? '—'} 名 / 简化第 {nItem?.rank ?? '—'} 名
@@ -982,7 +988,7 @@ export function BenchmarkApp({ domain, runs }: { domain: Domain; runs: Benchmark
                             {models.map(m => (
                               <th key={m.model_id} className="col-model-head">
                                 <div className="aa-th-model">
-                                  <span className="aa-model-dot" style={{ background: m.color }} />
+                                  <ModelLogo modelId={m.model_id} displayName={m.display_name} color={m.color} size={16} />
                                   <span>{m.display_name}</span>
                                 </div>
                                 <div className="aa-th-sub">
@@ -1079,7 +1085,7 @@ export function BenchmarkApp({ domain, runs }: { domain: Domain; runs: Benchmark
                           return (
                             <div key={m.model_id} className="aa-rationale-card">
                               <div className="aa-model-tile-head">
-                                <span className="aa-model-dot" style={{ background: m.color }} />
+                                <ModelLogo modelId={m.model_id} displayName={m.display_name} color={m.color} size={16} />
                                 <strong>{m.display_name}</strong>
                                 <span className="aa-case-tag">第 {item?.rank ?? '—'} 名</span>
                               </div>
@@ -1111,9 +1117,14 @@ export function BenchmarkApp({ domain, runs }: { domain: Domain; runs: Benchmark
                         return (
                           <div key={m.model_id} className="aa-model-panel-card">
                             <div className="aa-model-panel-head" style={{ borderTopColor: m.color }}>
-                              <div>
-                                <h3>{m.display_name}</h3>
-                                <span className="aa-card-sub">{m.provider} · {m.covered_cases}/{cases.length} 案</span>
+                              <div className="aa-model-card-brand">
+                                <span className="aa-model-logo-badge">
+                                  <ModelLogo modelId={m.model_id} displayName={m.display_name} color={m.color} size={20} />
+                                </span>
+                                <div>
+                                  <h3>{m.display_name}</h3>
+                                  <span className="aa-card-sub">{m.provider} · {m.covered_cases}/{cases.length} 案</span>
+                                </div>
                               </div>
                             </div>
                             <ol className="aa-panel-ol">
@@ -1175,7 +1186,7 @@ export function BenchmarkApp({ domain, runs }: { domain: Domain; runs: Benchmark
                     {pairedModels.map(pm => (
                       <div key={pm.model_id} className="aa-self-rho-item">
                         <div className="aa-th-model">
-                          <span className="aa-model-dot" style={{ background: pm.color }} />
+                          <ModelLogo modelId={pm.model_id} displayName={pm.display_name} color={pm.color} size={16} />
                           <span>{pm.display_name}</span>
                         </div>
                         <strong>{pm.selfRho === null ? '—' : pm.selfRho.toFixed(3)}</strong>

@@ -58,6 +58,13 @@ it('renders clean original-first panel with zero eyebrow slogans or paste form',
   expect(text).not.toContain('中国学者')
   expect(text).not.toContain('西方学者')
 
+  // Defaults to model cards view with brand logos and 3-tier score pills
+  expect(mount.querySelectorAll('.aa-model-panel-card')).toHaveLength(5)
+  expect(mount.querySelectorAll('.aa-model-panel-card .aa-model-logo')).toHaveLength(5)
+  expect(mount.querySelector('.aa-card-score-pill.pill-strong')).not.toBeNull()
+  expect(mount.querySelector('.aa-card-score-pill.pill-medium')).not.toBeNull()
+  expect(mount.querySelector('.aa-card-score-pill.pill-weak')).not.toBeNull()
+
   // Open in-place case full-text catalog without jumping away
   const catalogBtn = [...mount.querySelectorAll('button')].find(b => b.textContent?.trim() === '案例全文')!
   expect(catalogBtn.getAttribute('aria-expanded')).toBe('false')
@@ -67,7 +74,9 @@ it('renders clean original-first panel with zero eyebrow slogans or paste form',
   expect(mount.textContent).toContain('案情原文')
   expect(mount.textContent).toContain('简化案情')
 
-  // Three-tier rank color classes are present in table and cards
+  // Switch to table view and verify 3-tier rank color chips
+  const tableBtn = [...mount.querySelectorAll('button')].find(b => b.textContent?.trim() === '表格')!
+  await act(async () => tableBtn.click())
   expect(mount.querySelector('.aa-rank-chip.cell-strong')).not.toBeNull()
   expect(mount.querySelector('.aa-rank-chip.cell-medium')).not.toBeNull()
   expect(mount.querySelector('.aa-rank-chip.cell-weak')).not.toBeNull()
@@ -88,11 +97,6 @@ it('renders clean original-first panel with zero eyebrow slogans or paste form',
   await act(async () => firstTheoryBtn.click())
   expect(firstTheoryBtn.getAttribute('aria-expanded')).toBe('true')
   expect(mount.querySelector('.aa-rationale-drawer')).not.toBeNull()
-
-  // Switch to model cards view
-  const cardsBtn = [...mount.querySelectorAll('button')].find(b => b.textContent?.trim() === '模型卡片')!
-  await act(async () => cardsBtn.click())
-  expect(mount.querySelectorAll('.aa-model-panel-card')).toHaveLength(5)
 })
 
 it('renders neutral paired dual-version comparison and dual correlation matrices', async () => {
