@@ -991,9 +991,7 @@ export function BenchmarkApp({ domain, runs }: { domain: Domain; runs: Benchmark
                                   <ModelLogo modelId={m.model_id} displayName={m.display_name} color={m.color} size={16} />
                                   <span>{m.display_name}</span>
                                 </div>
-                                <div className="aa-th-sub">
-                                  {panelScope === 'overall' ? `${m.covered_cases}/${cases.length} 案` : m.provider}
-                                </div>
+                                <div className="aa-th-sub">{m.provider}</div>
                               </th>
                             ))}
                             <th className="col-num">模型平均名次</th>
@@ -1123,7 +1121,7 @@ export function BenchmarkApp({ domain, runs }: { domain: Domain; runs: Benchmark
                                 </span>
                                 <div>
                                   <h3>{m.display_name}</h3>
-                                  <span className="aa-card-sub">{m.provider} · {m.covered_cases}/{cases.length} 案</span>
+                                  <span className="aa-card-sub">{m.provider}</span>
                                 </div>
                               </div>
                             </div>
