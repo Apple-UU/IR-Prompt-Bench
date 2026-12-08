@@ -1,0 +1,472 @@
+[
+  {
+    "id": "A1",
+    "group": "A",
+    "title": "三皇同盟与欧洲和平",
+    "domain": "外交",
+    "nature": "合作",
+    "era": "历史事务",
+    "description": "1870—1871 年普法战争结束后，德意志帝国与俄国、奥匈帝国先后达成三皇同盟与三皇协约。直至 1890 年俾斯麦卸任，欧洲主要大国之间未再爆发大规模战争。三国为何能建立这类安排，欧洲大国间的和平又为何得以维持近二十年？",
+    "time_cutoff": "1890-12-31",
+    "framing_notes": "保留三皇同盟形式与近二十年和平史实，不预设结盟动机。",
+    "factual_sources": [
+      {
+        "title": "朱瀛泉：《俾斯麦结盟体系的建立和崩解》，《国际关系史》第三卷，第50—89页"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 A1",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      }
+    ],
+    "paper_description": "俾斯麦在1871—1890年任德意志帝国宰相，为了孤立和打击法国皇帝拿破仑，他促成德意志帝国皇帝威廉一世、俄国沙皇亚历山大二世和奥匈帝国皇帝弗朗茨·约瑟夫一世之间的结盟。虽然这种王朝结盟在性质上是决策者个人关系，与现代国家同盟不同，但这个联盟体系维持了欧洲近二十年的和平。"
+  },
+  {
+    "id": "A2",
+    "group": "A",
+    "title": "两次世界大战",
+    "domain": "安全",
+    "nature": "冲突",
+    "era": "历史事务",
+    "description": "20 世纪初，欧洲主要大国激烈争夺海外殖民地与势力范围，第一次世界大战于 1914 年爆发。20 世纪 30 年代，德国、意大利和日本相继对外军事扩张，第二次世界大战于 1939 年全面爆发。为何不到三十年内先后爆发两次世界大战？",
+    "time_cutoff": "1939-09-30",
+    "framing_notes": "保留殖民争夺、对外扩张与两次大战时间线，去掉对决策者思想或道德动机的预设。",
+    "factual_sources": [
+      {
+        "title": "黄鸿钊：《第一次世界大战时期的国际关系》；陈文波：《第二次世界大战全面爆发和战争初期的欧洲局势》"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 A2",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      }
+    ],
+    "paper_description": "20世纪初，强权的决策者们推崇帝国主义思想，对外采取殖民主义政策，导致了第一次世界大战。上世纪30年代，法西斯主义和军国主义思想盛行，这使强权的决策者们毫不顾忌国际道义，公开宣称为了获取海外自然资源必须对外进行军事扩张，世界大战再次爆发。"
+  },
+  {
+    "id": "A3",
+    "group": "A",
+    "title": "从国际联盟到联合国",
+    "domain": "外交",
+    "nature": "合作",
+    "era": "历史事务",
+    "description": "国际联盟于 1920 年成立，却未能阻止第二次世界大战爆发。1945 年联合国成立，安理会五个常任理事国拥有否决权。此后联合国开展了多项维和与国际合作行动，但也屡次因常任理事国分歧而难以就重大冲突通过决议。如何解释从国联到联合国的制度更替，以及联合国的功能与局限？",
+    "time_cutoff": "2026-05-26",
+    "framing_notes": "以组织架构、维和行动与否决僵局呈现事实，去掉对常任理事国动机的价值评价。",
+    "factual_sources": [
+      {
+        "title": "联合国宪章全文",
+        "url": "https://www.un.org/en/about-us/un-charter/full-text"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 A3",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      }
+    ],
+    "paper_description": "1920年成立的国联未能防止世界大战的再次发生。1944年美国总统罗斯福构想了建立新的维护世界和平的国际机构。他与丘吉尔和斯大林就战后建立“普遍性国际组织”达成共识。在美国政府的推动下，联合国于1945年建立，其宗旨是维护世界和平与促进国际合作。虽然联合国在维护国际和平和促进国际合作方面发挥了一些作用，可是安理会五常中部分国家在许多国际事务上经常采取双重标准，违反国际道义，使联合国也面临着效率不高的困境。"
+  },
+  {
+    "id": "A4",
+    "group": "A",
+    "title": "北约与华约的不同结局",
+    "domain": "安全",
+    "nature": "冲突与合作",
+    "era": "历史事务",
+    "description": "美国等国于 1949 年成立北约，苏联等国于 1955 年成立华约。冷战期间苏联曾出兵干预匈牙利和捷克斯洛伐克，美国未以同类军事行动改变北约盟国内部政局。华约于 1991 年解散，多数原成员后来加入北约。如何解释两大联盟内部军事干预行为及冷战后结局的差异？",
+    "time_cutoff": "2004-03-29",
+    "framing_notes": "保留军事干预差异与冷战后联盟结局，去掉关于战略信誉的因果预断。",
+    "factual_sources": [
+      {
+        "title": "北约：成员国及历次扩员",
+        "url": "https://www.nato.int/cps/en/natohq/topics_52044.htm"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 A4",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      }
+    ],
+    "paper_description": "冷战期间，美国组建了北约（NATO），苏联组建了华约（Warsaw Pact），形成两大军事集团对抗的局面。美国没有军事介入北约其他成员国的内政，建立了战略信誉，而苏联先后军事介入华约成员国的内政，削弱了其战略信誉。冷战后，华约解散，其多数成员加入了北约。"
+  },
+  {
+    "id": "A5",
+    "group": "A",
+    "title": "《世界人权宣言》与人权条约",
+    "domain": "意识形态",
+    "nature": "合作",
+    "era": "历史事务",
+    "description": "1948 年联合国大会通过《世界人权宣言》，提出各国共同追求的权利标准。此后数十年间，多项全球性与区域性人权条约陆续订立，将宣言中的多项条款转化为具有法律约束力的国际义务。为何各国先达成这一宣言，随后又持续缔结人权条约？",
+    "time_cutoff": "2006-12-31",
+    "framing_notes": "保留宣言通过与后续条约缔结的时间顺序，不预设前者必然导致后者。",
+    "factual_sources": [
+      {
+        "title": "联合国：《世界人权宣言》",
+        "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 A5",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      }
+    ],
+    "paper_description": "1948年12月10日，联合国大会颁布了《世界人权宣言》，申明了所有人民和所有国家努力实现的共同标准，首次规定基本人权应得到普遍保护。作为关于第一个人权问题的国际文件，该宣言为国际人权领域的实践奠定了基础，并促成了日后几十项人权条约的签订。"
+  },
+  {
+    "id": "A6",
+    "group": "A",
+    "title": "布雷顿森林货币体系的建立与终止",
+    "domain": "经济",
+    "nature": "冲突与合作",
+    "era": "历史事务",
+    "description": "1944 年，44 国代表在布雷顿森林会议上达成协议，各国货币按固定但可调整的汇率与美元挂钩，美国按每盎司 35 美元的官方价格兑换黄金。1971 年美国暂停美元兑换黄金，至 1973 年主要经济体相继采用浮动汇率。为何各国先建立这一体系，后来又结束了固定汇率安排？",
+    "time_cutoff": "1973-12-31",
+    "framing_notes": "以汇率机制、黄金兑换安排与政策节点替代对美元信誉和违约的定性。",
+    "factual_sources": [
+      {
+        "title": "美国联邦储备史：Nixon Ends Convertibility of U.S. Dollars to Gold",
+        "url": "https://www.federalreservehistory.org/essays/gold-convertibility-ends"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 A6",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      }
+    ],
+    "paper_description": "美国在二战中展现了最强大的国力，美元成为国际信誉最高的货币。美国等44个国家于1944年通过了《布雷顿森林协定》。该协定确立了一个“双挂钩”机制，即美元与黄金挂钩（35美元/盎司），其他成员国货币与美元挂钩，实行可调整的固定汇率制。面对黄金储备流失、通胀上升与贸易逆差加剧，美国政府不顾国际信誉，不再履行国际承诺，于1971年8月15日宣布美元与黄金脱钩。其他主要国家只好转向浮动汇率制，1973年布雷顿森林体系正式解体。"
+  },
+  {
+    "id": "A7",
+    "group": "A",
+    "title": "不扩散条约与核武器扩散",
+    "domain": "安全",
+    "nature": "冲突与合作",
+    "era": "历史事务",
+    "description": "《不扩散核武器条约》于 1968 年开放签署、1970 年生效，确立了防扩散、核裁军与和平利用核能三大支柱。此后，印度和巴基斯坦进行了核试验，朝鲜宣布退出条约后也进行了核试验；以色列既未加入条约，也未公开确认其核武库；2023 年俄罗斯宣布在白俄罗斯部署核武器。如何解释该条约的建立与此后持续出现的扩散和部署现象？",
+    "time_cutoff": "2026-05-26",
+    "framing_notes": "去掉对核大国信誉的预设判断，区分核试验、未公开核武库与境外核部署。",
+    "factual_sources": [
+      {
+        "title": "联合国裁军事务厅：《不扩散核武器条约》；SIPRI Yearbook 2025，第 6 章",
+        "url": "https://disarmament.unoda.org/wmd/nuclear/npt/"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 A7",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      }
+    ],
+    "paper_description": "美国和苏联与其他57个国家于1968年签署了《不扩散核武器条约》。该条约于1970年3月正式生效。该条约的宗旨是防止核扩散，推动核裁军和促进和平利用核能的国际合作。然而，部分核大国在防扩散方面实行双重标准，缺乏战略信誉。目前，以色列、印度、巴基斯坦、朝鲜和白俄罗斯已拥有了核武器。"
+  },
+  {
+    "id": "A8",
+    "group": "A",
+    "title": "美国退出反导条约",
+    "domain": "安全",
+    "nature": "冲突与合作",
+    "era": "历史事务",
+    "description": "美国与苏联于 1972 年签署《反弹道导弹条约》，限制双方部署反导系统。冷战结束后，克林顿政府曾推进国家导弹防御系统评估，但未退出条约；小布什政府于 2001 年发出退出通知，2002 年正式退出。美国为何在两届政府之间作出不同选择？",
+    "time_cutoff": "2002-06-13",
+    "framing_notes": "保留两届美国政府的政策分歧，去掉关于军事优势动机和战略信誉的预设。",
+    "factual_sources": [
+      {
+        "title": "小布什政府档案：2001 年 12 月 13 日总统声明",
+        "url": "https://georgewbush-whitehouse.archives.gov/news/releases/2001/12/20011213-4.html"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 A8",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      }
+    ],
+    "paper_description": "苏联和美国于1972年签署了《限制反弹道导弹系统条约》。该条约限制双方发展全国性导弹防御系统，以维持核威慑平衡。冷战后，美国成为唯一的超级大国，美国军方为扩大其军事优势提议退出这一条约。对此，民主党的克林顿政府为了维护美国的战略信誉拒绝了军方的建议，而共和党的小布什政府2001年执政后，不顾国际战略信誉，于2002年决定退出该条约。"
+  },
+  {
+    "id": "A9",
+    "group": "A",
+    "title": "人权、主权与保护责任",
+    "domain": "意识形态",
+    "nature": "合作",
+    "era": "历史事务",
+    "description": "冷战末期，东欧多个国家发生政治制度转型。此后，联合国继续通过人权文件，并于 2005 年世界首脑会议确认各国有责任保护其人口免遭灭绝种族罪、战争罪、族裔清洗和危害人类罪。如何解释国际社会围绕主权与保护人口责任的讨论变化及该框架的形成？",
+    "time_cutoff": "2005-09-16",
+    "framing_notes": "保留东欧转型、主权争论与规范形成，按 2005 年决议原文界定“保护的责任”。",
+    "factual_sources": [
+      {
+        "title": "联合国：2005 年世界首脑会议成果文件，第138–139段",
+        "url": "https://docs.un.org/A/RES/60/1"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 A9",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      }
+    ],
+    "paper_description": "冷战末期，民主化运动使东欧国家和其他地区的很多国家政治制度转型。与此同时，在国际层面上，人权高于主权的观念兴起，联合国通过了一系列保护人权的文件，并提出了国家保护责任（简称R2P）。R2P是指主权国家政府要承担起保护其人民个人安全的责任。"
+  },
+  {
+    "id": "A10",
+    "group": "A",
+    "title": "关贸总协定与世贸组织",
+    "domain": "经济",
+    "nature": "合作",
+    "era": "历史事务",
+    "description": "1947 年，首批缔约方签署《关税与贸易总协定》。历经多轮贸易谈判后，世界贸易组织于 1995 年成立，在原有货物贸易安排基础上增设服务贸易与知识产权等规则。其后约十五年里，全球贸易量增速总体高于全球产出增速。为何贸易体制由协定演变为常设组织，贸易增速又为何持续快于产出？",
+    "time_cutoff": "2009-12-31",
+    "framing_notes": "保留体制升级与贸易增速差异，不预先将变化归因于单一国家或政府。",
+    "factual_sources": [
+      {
+        "title": "世界贸易组织：多边贸易体制的历史",
+        "url": "https://www.wto.org/english/thewto_e/history_e/history_e.htm"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 A10",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      }
+    ],
+    "paper_description": "1947年关贸总协定（GATT）达成，其宗旨是通过削减关税和其它贸易壁垒，消除国际贸易中的差别待遇，促进国际贸易自由化，以充分利用世界资源，扩大商品的生产与流通。冷战后，美国政府推动全球化，GATT成员国协商后于1995年成立世界贸易组织（WTO），取代GATT。在WTO成立后的15年里，世界贸易量的增长速度是全球经济增长速度的1.5~2倍。"
+  },
+  {
+    "id": "B1",
+    "group": "B",
+    "title": "美国对伊朗动武",
+    "domain": "安全",
+    "nature": "冲突",
+    "era": "2017年以来",
+    "description": "以色列总理内塔尼亚胡多次主张对伊朗采取军事行动，历届美国政府均未与以色列联合发动同等规模的对伊战争。2026 年 2 月 28 日，美以同时对伊朗展开军事打击，伊朗最高领袖哈梅内伊在行动初期遇袭身亡。为何美国政府在 2026 年决定直接参战？",
+    "time_cutoff": "2026-05-08",
+    "framing_notes": "保留美国历届政府立场差异与军事打击事实，去掉法律定性与动机归因。",
+    "factual_sources": [
+      {
+        "title": "美国中央司令部：U.S. Forces Launch Operation Epic Fury",
+        "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4418396/us-forces-launch-operation-epic-fury/"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 B1",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      }
+    ],
+    "paper_description": "以往美国政府都拒绝了以色列总理内塔尼亚胡对伊朗发动战争的建议，而2026年美国新政府却接受了内塔尼亚胡的建议对伊朗发动了战争，并违反国际规则谋杀了伊朗国家领导人。"
+  },
+  {
+    "id": "B2",
+    "group": "B",
+    "title": "美国与北约盟友的关系变化",
+    "domain": "安全",
+    "nature": "冲突",
+    "era": "2017年以来",
+    "description": "美国与欧洲和加拿大长期在北约框架内开展军事合作。2025 年美国新政府上任后，美方先后提出控制格陵兰、将加拿大纳入美国，并在军费争议中提出可让西班牙退出联盟。美方还公开质疑继续承担部分联盟义务的条件。为何美国与北约盟友的关系在这一时期趋紧？",
+    "time_cutoff": "2026-05-20",
+    "framing_notes": "仅陈述公开主张与军费争议，不对联盟关系恶化程度作历史排名。",
+    "factual_sources": [
+      {
+        "title": "北约：《海牙峰会宣言》，2025 年 6 月 25 日；论文第7页 B2 及注④",
+        "url": "https://www.nato.int/cps/en/natohq/official_texts_236705.htm"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 B2",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      }
+    ],
+    "paper_description": "美国政府与北约的战略合作总体上曾保持长期稳定。2025年美国新政府提出要将丹麦的格陵兰岛纳入美国版图，把加拿大视为美国的第51个州，停止西班牙北约成员资格，威胁退出北约，于是美国与北约的关系恶化到历史上最严重程度。"
+  },
+  {
+    "id": "B3",
+    "group": "B",
+    "title": "关税上升与中美相对实力变化",
+    "domain": "经济",
+    "nature": "冲突",
+    "era": "2017年以来",
+    "description": "美国自 2018 年起分批提高对中国商品的关税，2025 年又扩大对多个贸易伙伴加征关税。同期多份国际实力评估指出，其他主要经济体与美国的综合实力差距有所扩大，而中国与美国的差距趋于收窄。如何解释关税升级与这一相对实力格局并存的现象？",
+    "time_cutoff": "2026-05-22",
+    "framing_notes": "将相对实力变化作为待解释的观察现象呈现，不预设关税是导致差距变化的直接原因。",
+    "factual_sources": [
+      {
+        "title": "美国国会研究处：Presidential 2025 Tariff Actions: Timeline and Status；论文第7–8页 B3",
+        "url": "https://www.congress.gov/crs-product/R48549"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 B3",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      },
+      {
+        "title": "洛伊研究所：2025 年亚洲实力指数",
+        "url": "https://www.lowyinstitute.org/publications/2025-asia-power-index-report/turbulence-and-uncertainty-2025-rankings"
+      }
+    ],
+    "paper_description": "2018年美国政府对华发动贸易战，2025年对所有大国都增加关税。在美国贸易保护主义政策影响下，其他大国与美国的实力差距都拉大了，而中国却缩小了与美国的实力差距。"
+  },
+  {
+    "id": "B4",
+    "group": "B",
+    "title": "大国竞争议题与战争形态",
+    "domain": "安全",
+    "nature": "冲突",
+    "era": "2017年以来",
+    "description": "冷战期间，美苏围绕意识形态与阵营展开对抗，并在多场地区战争中分别支持交战双方。近年中美竞争集中于半导体、人工智能与数字技术等领域，同期两国未在地区战争中相互扶持交战方。2022 年起俄罗斯对乌克兰发动全面战争，多个北约成员国向乌克兰提供军事援助。如何解释这几组大国竞争在议题与军事卷入方式上的差异？",
+    "time_cutoff": "2026-05-26",
+    "framing_notes": "按直接参战与提供军援的事实描述俄乌战争，不预先将其定性为代理人战争。",
+    "factual_sources": [
+      {
+        "title": "北约：对乌克兰的支持；论文第8页 B4",
+        "url": "https://www.nato.int/cps/en/natohq/topics_192648.htm"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 B4",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      }
+    ],
+    "paper_description": "冷战时期美苏战略竞争的核心是意识形态，竞争策略以代理人战争为主。当下中美战略竞争的核心是数字技术，中美战略竞争没有导致两国间的代理人战争。然而，自2022年以来，美国主导的北约与俄罗斯在乌克兰却进行了四年多的代理人战争。"
+  },
+  {
+    "id": "B5",
+    "group": "B",
+    "title": "欧洲战争与东亚同期局势",
+    "domain": "安全",
+    "nature": "冲突与合作",
+    "era": "2017年以来",
+    "description": "英国于 2017 年启动脱欧程序、2020 年正式离开欧盟。同期，主要欧洲国家在全球经济与外交格局中的相对份额有所下降，中国在经贸与外交事务中的影响力上升。安全方面，欧洲自 2022 年起爆发俄乌全面战争，而东亚同期未发生同等规模的国家间战争。为何欧洲与东亚在地区大国地位变化和安全局势上呈现明显反差？",
+    "time_cutoff": "2026-05-26",
+    "framing_notes": "区分脱欧启动与生效节点，保留跨地区对比，不预设经济地位变化与安全局势之间的因果关系。",
+    "factual_sources": [
+      {
+        "title": "欧盟理事会：EU–UK relations；论文第8页 B5",
+        "url": "https://www.consilium.europa.eu/en/policies/eu-relations-with-the-united-kingdom/"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 B5",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      }
+    ],
+    "paper_description": "自2017年英国脱欧以来，欧洲主要大国的国际地位都呈下降趋势，欧洲地区发生了大规模战争，而同期，中国国际地位不断上升，其所在的东亚地区没有发生大规模战争。"
+  },
+  {
+    "id": "B6",
+    "group": "B",
+    "title": "中美国际形象变化",
+    "domain": "外交",
+    "nature": "冲突与合作",
+    "era": "2017年以来",
+    "description": "2025 年以来，美国政府宣布退出或启动退出若干国际组织和协议，中国继续参与其中多项国际机制。盖洛普多国调查显示，2024 至 2025 年，受访国家对中国领导力的认可率中位数从 32% 升至 36%，对美国的认可率中位数从 39% 降至 31%。如何解释两国对外关系和国际形象在这一时期的不同变化？",
+    "time_cutoff": "2026-05-26",
+    "framing_notes": "以国际机制参与变动和盖洛普民调数据呈现事实，去掉对是否遵守国际规范的价值定性。",
+    "factual_sources": [
+      {
+        "title": "美国白宫：2026 年 1 月 7 日退出国际组织备忘录；论文第8页 B6",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/01/withdrawing-the-united-states-from-international-organizations-conventions-and-treaties-that-are-contrary-to-the-interests-of-the-united-states/"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 B6",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      },
+      {
+        "title": "盖洛普：China Edges Past U.S. in Global Approval Ratings",
+        "url": "https://news.gallup.com/poll/707945/china-edges-past-global-approval-ratings.aspx"
+      }
+    ],
+    "paper_description": "2025年以来，美国退出更多国际组织和协议，其总体对外关系呈恶化趋势，而中国坚持履行国际规范，对外关系总体呈现快速改善趋势。一些国际民调显示国际社会对中国的好感度大幅上升，而对美国的好感度则由正转负。"
+  },
+  {
+    "id": "B7",
+    "group": "B",
+    "title": "美国退出 TPP 后的区域贸易合作",
+    "domain": "经济",
+    "nature": "合作",
+    "era": "2017年以来",
+    "description": "美国于 2017 年退出 TPP，其余 11 国在日本等国推动下继续谈判，CPTPP 于 2018 年签署并开始生效。东盟十国与中国、日本、韩国、澳大利亚和新西兰签署的 RCEP 于 2022 年起陆续生效。为何美国退出 TPP 后，亚太区域贸易制度仍继续扩展？",
+    "time_cutoff": "2022-01-01",
+    "framing_notes": "区分协定签署与分批生效时间，保留美国退出后区域谈判继续推进的事实。",
+    "factual_sources": [
+      {
+        "title": "新西兰外交贸易部：CPTPP；《区域全面经济伙伴关系协定》官方资料",
+        "url": "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/cptpp"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 B7",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      },
+      {
+        "title": "RCEP 秘书处：各缔约方生效日期",
+        "url": "https://rcepsec.org/wp-content/uploads/2024/08/4.-List-of-RCEP-Parties-Implementing-the-Agreement-updated.pdf"
+      }
+    ],
+    "paper_description": "2017年1月美国退出TPP，但亚太地区经贸合作机制的建设并未停止。日本牵头推进11国继续谈判，于当年11月将TPP改名为“全面与进步跨太平洋伙伴关系协定”（CPTPP），2018年正式签署生效。东盟十国与中国、日本、韩国、澳大利亚、新西兰共15个国家于2022年1月又建成了《区域全面经济伙伴关系协定》这一全球人口最多、经贸规模最大的自由贸易区。"
+  },
+  {
+    "id": "B8",
+    "group": "B",
+    "title": "领导人更替与中国的三组双边关系",
+    "domain": "外交",
+    "nature": "冲突与合作",
+    "era": "2017年以来",
+    "description": "2025 年美国、韩国和日本先后更换领导人。与各自前任执政时期相比，中美发生新一轮关税争端，中韩恢复领导人互访并宣布改善合作，中日围绕涉台表态发生外交交涉。为何同一时期中国与美、韩、日三组双边关系朝不同方向变化？",
+    "time_cutoff": "2026-04-22",
+    "framing_notes": "保留三国领导人换届与各自双边互动事实，以具体事件代替笼统定性。",
+    "factual_sources": [
+      {
+        "title": "中国外交部：2025 年 11 月及 2026 年 1 月有关访问和例行记者会；论文第9页 B8",
+        "url": "https://www.mfa.gov.cn/"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 B8",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      }
+    ],
+    "paper_description": "2025年美国、韩国和日本三国都变更了国家领导人，同年，中国与这三个国家的关系都发生了重大变化。与三国的前任领导人时期比较，中美关系更加对抗，中韩关系明显改善，中日关系转向恶化。"
+  },
+  {
+    "id": "B9",
+    "group": "B",
+    "title": "加沙议题与联合国行动",
+    "domain": "安全",
+    "nature": "冲突",
+    "era": "2017年以来",
+    "description": "自 2024 年以来，联合国大会多次以绝大多数通过有关加沙停火或保护平民的决议。美国在安理会多次否决加沙停火草案，包括 2025 年 9 月 18 日获其余 14 个理事国支持的一项草案。加沙及周边地区的军事冲突并未因此结束。为何会员国多次表达停火要求，而联合国的相关决策与行动仍受限制？",
+    "time_cutoff": "2026-04-22",
+    "framing_notes": "区分联大决议与安理会表决，保留多数会员国停火呼声与安理会行动受阻的对照。",
+    "factual_sources": [
+      {
+        "title": "联合国安理会第10000次会议纪要",
+        "url": "https://docs.un.org/S/PV.10000"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 B9",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      }
+    ],
+    "paper_description": "自2024年以来，联合国绝大多数成员国谴责内塔尼亚胡当局屠杀加沙地区巴勒斯坦平民和对周边国家发动战争，由于美国政府对内塔尼亚胡的庇护，联合国无法采取有效措施阻止内塔尼亚胡当局在中东不断挑起战争的行为。"
+  },
+  {
+    "id": "B10",
+    "group": "B",
+    "title": "南南经贸增长与发达经济体贸易摩擦",
+    "domain": "经济",
+    "nature": "冲突与合作",
+    "era": "2017年以来",
+    "description": "自 2018 年中美关税争端以来，发展中经济体之间的经贸往来持续增长，中国与全球南方国家的贸易增速高于与发达经济体的贸易增速。同期，美国与欧盟、加拿大、墨西哥等传统贸易伙伴围绕关税和贸易规则反复发生摩擦。这两组趋势为何同时出现？",
+    "time_cutoff": "2026-04-20",
+    "framing_notes": "保留南南经贸扩张与美欧加墨贸易摩擦的对照，不将各国走势混为一谈。",
+    "factual_sources": [
+      {
+        "title": "联合国贸易和发展：《全球贸易更新》，2026年4月；论文第9页 B10",
+        "url": "https://unctad.org/news/global-trade-growth-continues-rising-fragility-weighs-developing-economies"
+      },
+      {
+        "title": "国际关系理论解释力的检验及范式启示",
+        "locator": "第二节 B10",
+        "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4"
+      }
+    ],
+    "paper_description": "自2018年发生中美贸易战以来，全球南方国家间的经济呈现合作不断增加的趋势，而发达国家之间的经济则呈现冲突不断增加的趋势。中国与南方国家的经贸关系发展快于与发达国家的经贸关系，美国与欧盟及NAFTA成员之间的贸易冲突则加剧。"
+  }
+]

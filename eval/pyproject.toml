@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ir-arena-eval"
+version = "1.0.0"
+requires-python = ">=3.11"
+description = "Reproducible ranking experiments for international relations theories"
+
+[project.scripts]
+ir-arena = "ir_arena_eval.cli:main"
+
+[tool.setuptools]
+packages = ["ir_arena_eval"]

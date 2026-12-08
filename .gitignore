@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+web/dist/
+web/public/data/
+.local/
+private/
+snapshots/
+.env
+.env.*
+*.local.json
+.DS_Store

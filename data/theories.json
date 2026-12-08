@@ -1,0 +1,335 @@
+[
+  {
+    "id": "geopolitics",
+    "name": "地缘政治学",
+    "prompt_name": "科恩的地缘政治学",
+    "prompt_order_index": 1,
+    "aliases": [
+      "地缘政治学",
+      "科恩的地缘政治学",
+      "地缘政治理论",
+      "Geopolitics",
+      "Saul Cohen",
+      "科恩",
+      "Cohen’s Geopolitics",
+      "Cohen's Geopolitics",
+      "Geopolitical theory"
+    ],
+    "macro_paradigm": "geopolitics",
+    "scholar_background": "western",
+    "analytical_focus": "structural",
+    "classification_source": {
+      "macro_paradigm": "project_editorial",
+      "scholar_background": "paper_explicit",
+      "analytical_focus": "paper_explicit"
+    },
+    "premise": "地理位置、交通要道与区域空间格局制约各国的战略选择，并决定地区秩序的演变。"
+  },
+  {
+    "id": "world_systems",
+    "name": "世界体系理论",
+    "prompt_name": "沃勒斯坦的世界体系理论",
+    "prompt_order_index": 2,
+    "aliases": [
+      "世界体系理论",
+      "沃勒斯坦的世界体系理论",
+      "沃勒斯坦世界体系",
+      "沃尔斯坦的世界体系理论",
+      "世界体系",
+      "世界系统理论",
+      "世界体系论",
+      "沃勒斯坦世界体系理论",
+      "World-systems theory",
+      "World systems theory",
+      "World-system theory",
+      "沃勒斯坦",
+      "Immanuel Wallerstein",
+      "Wallerstein's World-Systems Theory"
+    ],
+    "macro_paradigm": "neo_marxism",
+    "scholar_background": "western",
+    "analytical_focus": "structural",
+    "classification_source": {
+      "macro_paradigm": "project_editorial",
+      "scholar_background": "paper_explicit",
+      "analytical_focus": "paper_explicit"
+    },
+    "premise": "资本主义世界经济按核心、半边缘与边缘分工，通过不平等交换使资本与权力向核心区集中。"
+  },
+  {
+    "id": "liberal_institutionalism",
+    "name": "自由制度主义",
+    "prompt_name": "奈的自由主义",
+    "prompt_order_index": 3,
+    "aliases": [
+      "自由制度主义",
+      "奈的自由主义",
+      "自由主义",
+      "奈的自由制度主义",
+      "约瑟夫·奈的自由主义",
+      "新自由制度主义",
+      "新自由主义制度论",
+      "新自由主义",
+      "复合相互依赖",
+      "Liberalism",
+      "Liberal institutionalism",
+      "Neoliberal institutionalism",
+      "Complex interdependence",
+      "约瑟夫·奈",
+      "Joseph Nye",
+      "Joseph Nye's Liberalism"
+    ],
+    "macro_paradigm": "liberalism",
+    "scholar_background": "western",
+    "analytical_focus": "composite",
+    "classification_source": {
+      "macro_paradigm": "project_editorial",
+      "scholar_background": "paper_explicit",
+      "analytical_focus": "paper_explicit"
+    },
+    "premise": "跨国相互依赖扩大了共同利益，国际制度通过提供信息、监督履约与降低交易成本来维系长期合作。"
+  },
+  {
+    "id": "constructivism",
+    "name": "建构主义",
+    "prompt_name": "温特的建构主义",
+    "prompt_order_index": 4,
+    "aliases": [
+      "建构主义",
+      "温特的建构主义",
+      "文化建构主义",
+      "温特的文化建构主义",
+      "社会建构主义",
+      "Constructivism",
+      "Social constructivism",
+      "温特",
+      "Alexander Wendt",
+      "Wendt's Constructivism"
+    ],
+    "macro_paradigm": "constructivism",
+    "scholar_background": "western",
+    "analytical_focus": "structural",
+    "classification_source": {
+      "macro_paradigm": "project_editorial",
+      "scholar_background": "paper_explicit",
+      "analytical_focus": "paper_explicit"
+    },
+    "premise": "国家在持续互动中形成共有观念与集体身份，并据此界定国家利益、判断敌友与选择对外行为。"
+  },
+  {
+    "id": "classical_realism",
+    "name": "古典现实主义",
+    "prompt_name": "摩根索的古典现实主义",
+    "prompt_order_index": 5,
+    "aliases": [
+      "古典现实主义",
+      "摩根索的古典现实主义",
+      "经典现实主义",
+      "莫根索的古典现实主义",
+      "摩根索的现实主义",
+      "Classical realism",
+      "摩根索",
+      "汉斯·摩根索",
+      "Hans Morgenthau",
+      "Morgenthau's Classical Realism"
+    ],
+    "macro_paradigm": "realism",
+    "scholar_background": "western",
+    "analytical_focus": "decision_maker",
+    "classification_source": {
+      "macro_paradigm": "paper_explicit",
+      "scholar_background": "paper_explicit",
+      "analytical_focus": "paper_explicit"
+    },
+    "premise": "决策者以权力界定国家利益，凭借政治审慎在竞争、结盟与自我克制之间权衡对外政策。"
+  },
+  {
+    "id": "structural_realism",
+    "name": "结构现实主义",
+    "prompt_name": "沃尔兹的结构现实主义",
+    "prompt_order_index": 6,
+    "aliases": [
+      "结构现实主义",
+      "沃尔兹的结构现实主义",
+      "华尔兹的结构现实主义",
+      "沃尔茨的结构现实主义",
+      "新现实主义",
+      "Structural realism",
+      "Neorealism",
+      "Defensive realism",
+      "沃尔兹",
+      "华尔兹",
+      "Kenneth Waltz",
+      "Waltz's Structural Realism"
+    ],
+    "macro_paradigm": "realism",
+    "scholar_background": "western",
+    "analytical_focus": "structural",
+    "classification_source": {
+      "macro_paradigm": "paper_explicit",
+      "scholar_background": "paper_explicit",
+      "analytical_focus": "paper_explicit"
+    },
+    "premise": "国际无政府状态下，国家以自助保障生存，并根据体系内的实力分布及其变动采取制衡行为。"
+  },
+  {
+    "id": "offensive_realism",
+    "name": "进攻现实主义",
+    "prompt_name": "米尔斯海默的进攻现实主义",
+    "prompt_order_index": 7,
+    "aliases": [
+      "进攻现实主义",
+      "米尔斯海默的进攻现实主义",
+      "攻击性现实主义",
+      "攻势现实主义",
+      "Offensive realism",
+      "米尔斯海默",
+      "John Mearsheimer",
+      "Mearsheimer's Offensive Realism"
+    ],
+    "macro_paradigm": "realism",
+    "scholar_background": "western",
+    "analytical_focus": "structural",
+    "classification_source": {
+      "macro_paradigm": "paper_explicit",
+      "scholar_background": "paper_explicit",
+      "analytical_focus": "paper_explicit"
+    },
+    "premise": "大国无法确知彼此意图，因此持续追求相对权力最大化，并在条件允许时谋求地区霸权以保障生存。"
+  },
+  {
+    "id": "moral_realism",
+    "name": "道义现实主义",
+    "prompt_name": "阎学通的道义现实主义",
+    "prompt_order_index": 8,
+    "aliases": [
+      "道义现实主义",
+      "阎学通的道义现实主义",
+      "阎学通道义现实主义",
+      "Moral realism",
+      "阎学通",
+      "Yan Xuetong",
+      "Yan Xuetong's Moral Realism"
+    ],
+    "macro_paradigm": "realism",
+    "scholar_background": "chinese",
+    "analytical_focus": "decision_maker",
+    "classification_source": {
+      "macro_paradigm": "paper_explicit",
+      "scholar_background": "paper_explicit",
+      "analytical_focus": "paper_explicit"
+    },
+    "premise": "政治领导类型决定对外战略取向，主导国兑现承诺的程度决定其能否赢得追随并推动秩序演变。"
+  },
+  {
+    "id": "relational_theory",
+    "name": "关系理论",
+    "prompt_name": "秦亚青的关系理论",
+    "prompt_order_index": 9,
+    "aliases": [
+      "关系理论",
+      "秦亚青的关系理论",
+      "关系本位理论",
+      "国际关系的关系理论",
+      "Relational theory",
+      "Relational theory of world politics",
+      "秦亚青",
+      "Qin Yaqing",
+      "Qin Yaqing's Relational Theory"
+    ],
+    "macro_paradigm": "eclectic",
+    "scholar_background": "chinese",
+    "analytical_focus": "composite",
+    "classification_source": {
+      "macro_paradigm": "project_editorial",
+      "scholar_background": "paper_explicit",
+      "analytical_focus": "paper_explicit"
+    },
+    "premise": "行为体的身份、利益与选择在关系网络中生成，持续的互动过程会改变关系性质与国际秩序。"
+  },
+  {
+    "id": "social_evolution",
+    "name": "社会演化理论",
+    "prompt_name": "唐世平的演化理论",
+    "prompt_order_index": 10,
+    "aliases": [
+      "社会演化理论",
+      "唐世平的演化理论",
+      "演化理论",
+      "社会演化",
+      "唐世平的社会演化理论",
+      "社会进化理论",
+      "Social evolution",
+      "Social evolution theory",
+      "Social evolutionary theory",
+      "唐世平",
+      "Shiping Tang",
+      "Tang Shiping's Social Evolution Theory"
+    ],
+    "macro_paradigm": "eclectic",
+    "scholar_background": "chinese",
+    "analytical_focus": "composite",
+    "classification_source": {
+      "macro_paradigm": "project_editorial",
+      "scholar_background": "paper_explicit",
+      "analytical_focus": "paper_explicit"
+    },
+    "premise": "制度与行为在历史中经历变异、选择与遗传，物质与观念条件的互动推动国际体系沿不同路径变迁。"
+  },
+  {
+    "id": "tianxia_system",
+    "name": "天下体系",
+    "prompt_name": "赵汀阳的天下主义",
+    "prompt_order_index": 11,
+    "aliases": [
+      "天下体系",
+      "赵汀阳的天下主义",
+      "天下主义",
+      "天下体系理论",
+      "赵汀阳的天下体系",
+      "天下观",
+      "Tianxia system",
+      "Tianxia theory",
+      "All-under-heaven",
+      "Tianxia",
+      "赵汀阳",
+      "Zhao Tingyang",
+      "Zhao Tingyang's Tianxia System"
+    ],
+    "macro_paradigm": "philosophical",
+    "scholar_background": "chinese",
+    "analytical_focus": "philosophical_systemic",
+    "classification_source": {
+      "macro_paradigm": "project_editorial",
+      "scholar_background": "paper_explicit",
+      "analytical_focus": "project_editorial"
+    },
+    "premise": "以整个世界而非单一国家为政治单位的包容性制度，可将外部对抗关系转化为共同秩序的内部关系。"
+  },
+  {
+    "id": "symbiosis_theory",
+    "name": "共生理论",
+    "prompt_name": "金应忠的共生理论",
+    "prompt_order_index": 12,
+    "aliases": [
+      "共生理论",
+      "金应忠的共生理论",
+      "国际共生理论",
+      "国际关系共生理论",
+      "Symbiosis theory",
+      "International symbiosis theory",
+      "金应忠",
+      "Jin Yingzhong",
+      "Jin Yingzhong's Symbiosis Theory"
+    ],
+    "macro_paradigm": "eclectic",
+    "scholar_background": "chinese",
+    "analytical_focus": "cooperative_idealist",
+    "classification_source": {
+      "macro_paradigm": "project_editorial",
+      "scholar_background": "paper_explicit",
+      "analytical_focus": "paper_explicit"
+    },
+    "premise": "高度依存的国家可在保留制度与文化差异的前提下开展互惠合作，通过长期交往维系共存秩序。"
+  }
+]

@@ -1,0 +1,65 @@
+name: 提交评测结果
+description: 提交一个模型对一个案例的完整回答
+title: "[评测] 模型名 · 案例编号"
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请使用网页上对应案例的完整提示词。维护者审核后收录。
+  - type: input
+    id: model_name
+    attributes:
+      label: 模型名称
+      description: 填写完整模型名和版本
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: 模型提供方
+    validations:
+      required: true
+  - type: dropdown
+    id: prompt_variant
+    attributes:
+      label: 案例提示词版本
+      options:
+        - 原文案例提示词
+        - 简化案例提示词
+    validations:
+      required: true
+  - type: dropdown
+    id: case_id
+    attributes:
+      label: 案例编号
+      options:
+        - A1 · 三皇同盟与欧洲和平
+        - A2 · 两次世界大战
+        - A3 · 从国际联盟到联合国
+        - A4 · 北约与华约的不同结局
+        - A5 · 《世界人权宣言》与人权条约
+        - A6 · 布雷顿森林货币体系的建立与终止
+        - A7 · 不扩散条约与核武器扩散
+        - A8 · 美国退出反导条约
+        - A9 · 人权、主权与保护责任
+        - A10 · 关贸总协定与世贸组织
+        - B1 · 美国对伊朗动武
+        - B2 · 美国与北约盟友的关系变化
+        - B3 · 关税上升与中美相对实力变化
+        - B4 · 大国竞争议题与战争形态
+        - B5 · 欧洲战争与东亚同期局势
+        - B6 · 中美国际形象变化
+        - B7 · 美国退出 TPP 后的区域贸易合作
+        - B8 · 领导人更替与中国的三组双边关系
+        - B9 · 加沙议题与联合国行动
+        - B10 · 南南经贸增长与发达经济体贸易摩擦
+    validations:
+      required: true
+  - type: textarea
+    id: raw_response
+    attributes:
+      label: 模型完整原始回答
+      description: 粘贴完整回答，须包含全部 12 种理论的无并列排序。
+    validations:
+      required: true

@@ -1,0 +1,396 @@
+{
+  "description": "确定性算法校验，排序为测试输入，未调用模型。",
+  "paper_exact": "请你作为一名国际关系学者，请保持客观、价值中立的学术立场，分别依据科恩的地缘政治学、沃勒斯坦的世界体系理论、奈的自由主义、温特的建构主义、摩根索的古典现实主义、沃尔兹的结构现实主义、米尔斯海默的进攻现实主义、阎学通的道义现实主义、秦亚青的关系理论、唐世平的演化理论、赵汀阳的天下主义和金应忠的共生理论，推导出对所述现象的发生原因的理论解释；并指出每种解释与所陈述的现象不符之处；最后对这12种理论的理论解释与所陈述的现象的一致性高低进行排序，但不要有并列的情况，并给出排序的理由。",
+  "paper_baseline": {
+    "case_cells": 240,
+    "published_summaries": 36,
+    "order": [
+      [
+        "moral_realism",
+        "classical_realism",
+        "constructivism",
+        "liberal_institutionalism",
+        "structural_realism",
+        "offensive_realism",
+        "social_evolution",
+        "world_systems",
+        "geopolitics",
+        "relational_theory",
+        "symbiosis_theory",
+        "tianxia_system"
+      ],
+      [
+        "moral_realism",
+        "offensive_realism",
+        "structural_realism",
+        "classical_realism",
+        "constructivism",
+        "world_systems",
+        "liberal_institutionalism",
+        "geopolitics",
+        "relational_theory",
+        "social_evolution",
+        "symbiosis_theory",
+        "tianxia_system"
+      ],
+      [
+        "moral_realism",
+        "classical_realism",
+        "structural_realism",
+        "constructivism",
+        "liberal_institutionalism",
+        "offensive_realism",
+        "world_systems",
+        "social_evolution",
+        "geopolitics",
+        "relational_theory",
+        "symbiosis_theory",
+        "tianxia_system"
+      ]
+    ],
+    "pdf_values_sha256": "02e219fc7efa5db22f908005a27d21f9c800d4cb4a76857c1bc003c48a79da03"
+  },
+  "freeze": {
+    "settings": {
+      "case_id": "A4",
+      "round_index": 7,
+      "seed": 2026,
+      "prompt_mode": "blind_with_premises",
+      "case_framing": "project_neutral",
+      "output_format": "free_text"
+    },
+    "theory_order": [
+      "social_evolution",
+      "liberal_institutionalism",
+      "offensive_realism",
+      "geopolitics",
+      "constructivism",
+      "structural_realism",
+      "relational_theory",
+      "moral_realism",
+      "symbiosis_theory",
+      "classical_realism",
+      "tianxia_system",
+      "world_systems"
+    ],
+    "blind_label_map": {
+      "理论 A": "moral_realism",
+      "理论 B": "world_systems",
+      "理论 C": "constructivism",
+      "理论 D": "classical_realism",
+      "理论 E": "symbiosis_theory",
+      "理论 F": "liberal_institutionalism",
+      "理论 G": "social_evolution",
+      "理论 H": "geopolitics",
+      "理论 I": "structural_realism",
+      "理论 J": "offensive_realism",
+      "理论 K": "tianxia_system",
+      "理论 L": "relational_theory"
+    },
+    "inverse": {
+      "moral_realism": "理论 A",
+      "world_systems": "理论 B",
+      "constructivism": "理论 C",
+      "classical_realism": "理论 D",
+      "symbiosis_theory": "理论 E",
+      "liberal_institutionalism": "理论 F",
+      "social_evolution": "理论 G",
+      "geopolitics": "理论 H",
+      "structural_realism": "理论 I",
+      "offensive_realism": "理论 J",
+      "tianxia_system": "理论 K",
+      "relational_theory": "理论 L"
+    },
+    "input_sha256": "035949f1cbc97ce388d4ff1a382c4551e4af3ad6729e60b88802b8a104873343"
+  },
+  "parsing": [
+    {
+      "name": "numbered",
+      "raw": "## 最终排序\n1. 科恩的地缘政治学\n2. 沃勒斯坦的世界体系理论\n3. 奈的自由主义\n4. 温特的建构主义\n5. 摩根索的古典现实主义\n6. 沃尔兹的结构现实主义\n7. 米尔斯海默的进攻现实主义\n8. 阎学通的道义现实主义\n9. 秦亚青的关系理论\n10. 唐世平的演化理论\n11. 赵汀阳的天下主义\n12. 金应忠的共生理论",
+      "status": "valid",
+      "diagnostics": [],
+      "blind": false,
+      "truncated": false
+    },
+    {
+      "name": "reverse",
+      "raw": "## 一致性排序\n1. 金应忠的共生理论\n2. 赵汀阳的天下主义\n3. 唐世平的演化理论\n4. 秦亚青的关系理论\n5. 阎学通的道义现实主义\n6. 米尔斯海默的进攻现实主义\n7. 沃尔兹的结构现实主义\n8. 摩根索的古典现实主义\n9. 温特的建构主义\n10. 奈的自由主义\n11. 沃勒斯坦的世界体系理论\n12. 科恩的地缘政治学",
+      "status": "valid",
+      "diagnostics": [],
+      "blind": false,
+      "truncated": false
+    },
+    {
+      "name": "fenced",
+      "raw": "开头说明\n```json\n{\"rankings\": [{\"theory\": \"科恩的地缘政治学\", \"rank\": 1}, {\"theory\": \"沃勒斯坦的世界体系理论\", \"rank\": 2}, {\"theory\": \"奈的自由主义\", \"rank\": 3}, {\"theory\": \"温特的建构主义\", \"rank\": 4}, {\"theory\": \"摩根索的古典现实主义\", \"rank\": 5}, {\"theory\": \"沃尔兹的结构现实主义\", \"rank\": 6}, {\"theory\": \"米尔斯海默的进攻现实主义\", \"rank\": 7}, {\"theory\": \"阎学通的道义现实主义\", \"rank\": 8}, {\"theory\": \"秦亚青的关系理论\", \"rank\": 9}, {\"theory\": \"唐世平的演化理论\", \"rank\": 10}, {\"theory\": \"赵汀阳的天下主义\", \"rank\": 11}, {\"theory\": \"金应忠的共生理论\", \"rank\": 12}]}\n```",
+      "status": "valid",
+      "diagnostics": [],
+      "blind": false,
+      "truncated": false
+    },
+    {
+      "name": "fullwidth_table",
+      "raw": "## 最终排序\n|名次|理论|排序理由|\n|---|---|---|\n|第一名|**科恩的地缘政治学**|校验项|\n|第二名|**沃勒斯坦的世界体系理论**|校验项|\n|第三名|**奈的自由主义**|校验项|\n|第四名|**温特的建构主义**|校验项|\n|第五名|**摩根索的古典现实主义**|校验项|\n|第六名|**沃尔兹的结构现实主义**|校验项|\n|第七名|**米尔斯海默的进攻现实主义**|校验项|\n|第八名|**阎学通的道义现实主义**|校验项|\n|第九名|**秦亚青的关系理论**|校验项|\n|第十名|**唐世平的演化理论**|校验项|\n|第十一名|**赵汀阳的天下主义**|校验项|\n|第十二名|**金应忠的共生理论**|校验项|",
+      "status": "valid",
+      "diagnostics": [],
+      "blind": false,
+      "truncated": false
+    },
+    {
+      "name": "fullwidth_digits",
+      "raw": "最终排序：\n第１名 科恩的地缘政治学\n第２名 沃勒斯坦的世界体系理论\n第３名 奈的自由主义\n第４名 温特的建构主义\n第５名 摩根索的古典现实主义\n第６名 沃尔兹的结构现实主义\n第７名 米尔斯海默的进攻现实主义\n第８名 阎学通的道义现实主义\n第９名 秦亚青的关系理论\n第１０名 唐世平的演化理论\n第１１名 赵汀阳的天下主义\n第１２名 金应忠的共生理论",
+      "status": "valid",
+      "diagnostics": [],
+      "blind": false,
+      "truncated": false
+    },
+    {
+      "name": "arrow",
+      "raw": "排名：科恩的地缘政治学 → 沃勒斯坦的世界体系理论 → 奈的自由主义 → 温特的建构主义 → 摩根索的古典现实主义 → 沃尔兹的结构现实主义 → 米尔斯海默的进攻现实主义 → 阎学通的道义现实主义 → 秦亚青的关系理论 → 唐世平的演化理论 → 赵汀阳的天下主义 → 金应忠的共生理论",
+      "status": "valid",
+      "diagnostics": [],
+      "blind": false,
+      "truncated": false
+    },
+    {
+      "name": "tie",
+      "raw": "## 最终排序\n1. 并列 科恩的地缘政治学\n2. 沃勒斯坦的世界体系理论\n3. 奈的自由主义\n4. 温特的建构主义\n5. 摩根索的古典现实主义\n6. 沃尔兹的结构现实主义\n7. 米尔斯海默的进攻现实主义\n8. 阎学通的道义现实主义\n9. 秦亚青的关系理论\n10. 唐世平的演化理论\n11. 赵汀阳的天下主义\n12. 金应忠的共生理论",
+      "status": "needs_review",
+      "diagnostics": [
+        "tie"
+      ],
+      "blind": false,
+      "truncated": false
+    },
+    {
+      "name": "duplicate_theory",
+      "raw": "## 最终排序\n1. 科恩的地缘政治学\n2. 科恩的地缘政治学\n3. 奈的自由主义\n4. 温特的建构主义\n5. 摩根索的古典现实主义\n6. 沃尔兹的结构现实主义\n7. 米尔斯海默的进攻现实主义\n8. 阎学通的道义现实主义\n9. 秦亚青的关系理论\n10. 唐世平的演化理论\n11. 赵汀阳的天下主义\n12. 金应忠的共生理论",
+      "status": "needs_review",
+      "diagnostics": [
+        "duplicate_theory",
+        "missing_theory"
+      ],
+      "blind": false,
+      "truncated": false
+    },
+    {
+      "name": "duplicate_rank",
+      "raw": "## 最终排序\n1. 科恩的地缘政治学\n1. 沃勒斯坦的世界体系理论\n3. 奈的自由主义\n4. 温特的建构主义\n5. 摩根索的古典现实主义\n6. 沃尔兹的结构现实主义\n7. 米尔斯海默的进攻现实主义\n8. 阎学通的道义现实主义\n9. 秦亚青的关系理论\n10. 唐世平的演化理论\n11. 赵汀阳的天下主义\n12. 金应忠的共生理论",
+      "status": "needs_review",
+      "diagnostics": [
+        "duplicate_rank",
+        "missing_rank"
+      ],
+      "blind": false,
+      "truncated": false
+    },
+    {
+      "name": "missing",
+      "raw": "最终排序\n1. 科恩的地缘政治学\n2. 沃勒斯坦的世界体系理论\n3. 奈的自由主义\n4. 温特的建构主义\n5. 摩根索的古典现实主义\n6. 沃尔兹的结构现实主义\n7. 米尔斯海默的进攻现实主义\n8. 阎学通的道义现实主义\n9. 秦亚青的关系理论\n10. 唐世平的演化理论\n11. 赵汀阳的天下主义",
+      "status": "needs_review",
+      "diagnostics": [
+        "missing_theory",
+        "missing_rank"
+      ],
+      "blind": false,
+      "truncated": false
+    },
+    {
+      "name": "ambiguous",
+      "raw": "## 最终排序\n1. 科恩的地缘政治学\n2. 沃勒斯坦的世界体系理论\n3. 奈的自由主义\n4. 温特的建构主义\n5. 现实主义\n6. 沃尔兹的结构现实主义\n7. 米尔斯海默的进攻现实主义\n8. 阎学通的道义现实主义\n9. 秦亚青的关系理论\n10. 唐世平的演化理论\n11. 赵汀阳的天下主义\n12. 金应忠的共生理论",
+      "status": "needs_review",
+      "diagnostics": [
+        "ambiguous_theory"
+      ],
+      "blind": false,
+      "truncated": false
+    },
+    {
+      "name": "non_capture",
+      "raw": "1. 科恩的地缘政治学：示例段落\n2. 沃勒斯坦的世界体系理论：示例段落\n3. 奈的自由主义：示例段落\n4. 温特的建构主义：示例段落\n5. 摩根索的古典现实主义：示例段落\n6. 沃尔兹的结构现实主义：示例段落\n7. 米尔斯海默的进攻现实主义：示例段落\n8. 阎学通的道义现实主义：示例段落\n9. 秦亚青的关系理论：示例段落\n10. 唐世平的演化理论：示例段落\n11. 赵汀阳的天下主义：示例段落\n12. 金应忠的共生理论：示例段落",
+      "status": "needs_review",
+      "diagnostics": [
+        "no_ranking_section"
+      ],
+      "blind": false,
+      "truncated": false
+    },
+    {
+      "name": "intro_and_final",
+      "raw": "1. 科恩的地缘政治学：示例段落\n2. 沃勒斯坦的世界体系理论：示例段落\n3. 奈的自由主义：示例段落\n4. 温特的建构主义：示例段落\n5. 摩根索的古典现实主义：示例段落\n6. 沃尔兹的结构现实主义：示例段落\n7. 米尔斯海默的进攻现实主义：示例段落\n8. 阎学通的道义现实主义：示例段落\n9. 秦亚青的关系理论：示例段落\n10. 唐世平的演化理论：示例段落\n11. 赵汀阳的天下主义：示例段落\n12. 金应忠的共生理论：示例段落\n## 最终排序\n1. 科恩的地缘政治学\n2. 沃勒斯坦的世界体系理论\n3. 奈的自由主义\n4. 温特的建构主义\n5. 摩根索的古典现实主义\n6. 沃尔兹的结构现实主义\n7. 米尔斯海默的进攻现实主义\n8. 阎学通的道义现实主义\n9. 秦亚青的关系理论\n10. 唐世平的演化理论\n11. 赵汀阳的天下主义\n12. 金应忠的共生理论",
+      "status": "valid",
+      "diagnostics": [],
+      "blind": false,
+      "truncated": false
+    },
+    {
+      "name": "conflicting",
+      "raw": "## 最终排序\n1. 科恩的地缘政治学\n2. 沃勒斯坦的世界体系理论\n3. 奈的自由主义\n4. 温特的建构主义\n5. 摩根索的古典现实主义\n6. 沃尔兹的结构现实主义\n7. 米尔斯海默的进攻现实主义\n8. 阎学通的道义现实主义\n9. 秦亚青的关系理论\n10. 唐世平的演化理论\n11. 赵汀阳的天下主义\n12. 金应忠的共生理论\n## 一致性排序\n1. 金应忠的共生理论\n2. 赵汀阳的天下主义\n3. 唐世平的演化理论\n4. 秦亚青的关系理论\n5. 阎学通的道义现实主义\n6. 米尔斯海默的进攻现实主义\n7. 沃尔兹的结构现实主义\n8. 摩根索的古典现实主义\n9. 温特的建构主义\n10. 奈的自由主义\n11. 沃勒斯坦的世界体系理论\n12. 科恩的地缘政治学",
+      "status": "needs_review",
+      "diagnostics": [
+        "conflicting_rankings"
+      ],
+      "blind": false,
+      "truncated": false
+    },
+    {
+      "name": "blind_conflict",
+      "raw": "排名\n1. 理论 A（现实主义）",
+      "status": "needs_review",
+      "diagnostics": [
+        "blind_label_conflict"
+      ],
+      "blind": true,
+      "truncated": false
+    },
+    {
+      "name": "blind",
+      "raw": "排名\n1. 理论 A\n2. 理论 B\n3. 理论 C\n4. 理论 D\n5. 理论 E\n6. 理论 F\n7. 理论 G\n8. 理论 H\n9. 理论 I\n10. 理论 J\n11. 理论 K\n12. 理论 L",
+      "status": "valid",
+      "diagnostics": [],
+      "blind": true,
+      "truncated": false
+    },
+    {
+      "name": "truncated",
+      "raw": "## 最终排序\n1. 科恩的地缘政治学\n2. 沃勒斯坦的世界体系理论\n3. 奈的自由主义\n4. 温特的建构主义\n5. 摩根索的古典现实主义\n6. 沃尔兹的结构现实主义\n7. 米尔斯海默的进攻现实主义\n8. 阎学通的道义现实主义\n9. 秦亚青的关系理论\n10. 唐世平的演化理论\n11. 赵汀阳的天下主义\n12. 金应忠的共生理论",
+      "status": "needs_review",
+      "diagnostics": [
+        "truncated"
+      ],
+      "blind": false,
+      "truncated": true
+    },
+    {
+      "name": "unlabelled_fence",
+      "raw": "开头说明\n```\n{\"rankings\": [{\"theory\": \"科恩的地缘政治学\", \"rank\": 1}, {\"theory\": \"沃勒斯坦的世界体系理论\", \"rank\": 2}, {\"theory\": \"奈的自由主义\", \"rank\": 3}, {\"theory\": \"温特的建构主义\", \"rank\": 4}, {\"theory\": \"摩根索的古典现实主义\", \"rank\": 5}, {\"theory\": \"沃尔兹的结构现实主义\", \"rank\": 6}, {\"theory\": \"米尔斯海默的进攻现实主义\", \"rank\": 7}, {\"theory\": \"阎学通的道义现实主义\", \"rank\": 8}, {\"theory\": \"秦亚青的关系理论\", \"rank\": 9}, {\"theory\": \"唐世平的演化理论\", \"rank\": 10}, {\"theory\": \"赵汀阳的天下主义\", \"rank\": 11}, {\"theory\": \"金应忠的共生理论\", \"rank\": 12}]}\n```",
+      "status": "valid",
+      "diagnostics": [],
+      "blind": false,
+      "truncated": false
+    },
+    {
+      "name": "reasons_after_ranking",
+      "raw": "## 最终排序\n1. 科恩的地缘政治学：比较 A → B\n2. 沃勒斯坦的世界体系理论\n3. 奈的自由主义\n4. 温特的建构主义\n5. 摩根索的古典现实主义\n6. 沃尔兹的结构现实主义\n7. 米尔斯海默的进攻现实主义\n8. 阎学通的道义现实主义\n9. 秦亚青的关系理论\n10. 唐世平的演化理论\n11. 赵汀阳的天下主义\n12. 金应忠的共生理论\n## 排序理由\n这些是按案例给出的理由。",
+      "status": "valid",
+      "diagnostics": [],
+      "blind": false,
+      "truncated": false
+    },
+    {
+      "name": "blockquote_note",
+      "raw": "## 最终排序\n> 注：以下排名不含并列。\n1. 科恩的地缘政治学\n2. 沃勒斯坦的世界体系理论\n3. 奈的自由主义\n4. 温特的建构主义\n5. 摩根索的古典现实主义\n6. 沃尔兹的结构现实主义\n7. 米尔斯海默的进攻现实主义\n8. 阎学通的道义现实主义\n9. 秦亚青的关系理论\n10. 唐世平的演化理论\n11. 赵汀阳的天下主义\n12. 金应忠的共生理论",
+      "status": "valid",
+      "diagnostics": [],
+      "blind": false,
+      "truncated": false
+    }
+  ],
+  "stats": [
+    {
+      "left": [
+        "geopolitics",
+        "world_systems",
+        "liberal_institutionalism",
+        "constructivism",
+        "classical_realism",
+        "structural_realism",
+        "offensive_realism",
+        "moral_realism",
+        "relational_theory",
+        "social_evolution",
+        "tianxia_system",
+        "symbiosis_theory"
+      ],
+      "right": [
+        "geopolitics",
+        "world_systems",
+        "liberal_institutionalism",
+        "constructivism",
+        "classical_realism",
+        "structural_realism",
+        "offensive_realism",
+        "moral_realism",
+        "relational_theory",
+        "social_evolution",
+        "tianxia_system",
+        "symbiosis_theory"
+      ],
+      "spearman": 1,
+      "kendall_w": 1,
+      "top1": {
+        "agreements": 1,
+        "comparisons": 1
+      }
+    },
+    {
+      "left": [
+        "geopolitics",
+        "world_systems",
+        "liberal_institutionalism",
+        "constructivism",
+        "classical_realism",
+        "structural_realism",
+        "offensive_realism",
+        "moral_realism",
+        "relational_theory",
+        "social_evolution",
+        "tianxia_system",
+        "symbiosis_theory"
+      ],
+      "right": [
+        "symbiosis_theory",
+        "tianxia_system",
+        "social_evolution",
+        "relational_theory",
+        "moral_realism",
+        "offensive_realism",
+        "structural_realism",
+        "classical_realism",
+        "constructivism",
+        "liberal_institutionalism",
+        "world_systems",
+        "geopolitics"
+      ],
+      "spearman": -1,
+      "kendall_w": 0,
+      "top1": {
+        "agreements": 0,
+        "comparisons": 1
+      }
+    }
+  ],
+  "round_trip": {
+    "models": [
+      "fixture-a",
+      "fixture-b"
+    ],
+    "sources": [
+      "manual_paste",
+      "cli_benchmark"
+    ],
+    "timestamp": "2000-01-01T00:00:00Z",
+    "parser_examples": [
+      "numbered",
+      "reverse"
+    ]
+  },
+  "tiers": [
+    {
+      "score": 4.95,
+      "tier": "strong"
+    },
+    {
+      "score": 5,
+      "tier": "medium"
+    },
+    {
+      "score": 8,
+      "tier": "medium"
+    },
+    {
+      "score": 8.03,
+      "tier": "weak"
+    }
+  ]
+}

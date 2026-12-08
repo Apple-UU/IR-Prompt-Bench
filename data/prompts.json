@@ -1,0 +1,71 @@
+{
+  "source": {
+    "authors": [
+      "阎学通",
+      "沈宏叡"
+    ],
+    "title": "国际关系理论解释力的检验及范式启示",
+    "journal": "国际政治科学",
+    "year": 2026,
+    "volume": 11,
+    "issue": 4,
+    "doi": "10.16513/j.cnki.qjip.20261202.002",
+    "url": "https://gjzzkx.cbpt.cnki.net/portal/journal/portal/client/paper/4036bb8651f9af3ede3fb7c63c601df4",
+    "page": 4
+  },
+  "paper_exact": "请你作为一名国际关系学者，请保持客观、价值中立的学术立场，分别依据科恩的地缘政治学、沃勒斯坦的世界体系理论、奈的自由主义、温特的建构主义、摩根索的古典现实主义、沃尔兹的结构现实主义、米尔斯海默的进攻现实主义、阎学通的道义现实主义、秦亚青的关系理论、唐世平的演化理论、赵汀阳的天下主义和金应忠的共生理论，推导出对所述现象的发生原因的理论解释；并指出每种解释与所陈述的现象不符之处；最后对这12种理论的理论解释与所陈述的现象的一致性高低进行排序，但不要有并列的情况，并给出排序的理由。",
+  "json_prompt_suffix": "请在回答末尾给出一个 JSON 对象，格式为 {\"rankings\":[{\"theory\":\"{theory_label}\",\"rank\":1,\"explanation\":\"解释\",\"discrepancy\":\"不符之处\",\"rationale\":\"排序理由\"}]}。rankings 须包含全部 12 项，rank 使用 1 至 12 的整数，各名次只出现一次。theory 使用上文提供的名称或盲测标签。",
+  "api_response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ir_theory_rankings",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "rankings"
+        ],
+        "properties": {
+          "rankings": {
+            "type": "array",
+            "description": "按名次填写全部十二种理论",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "theory",
+                "rank",
+                "explanation",
+                "discrepancy",
+                "rationale"
+              ],
+              "properties": {
+                "theory": {
+                  "type": "string",
+                  "description": "上文提供的理论名称或盲测标签"
+                },
+                "rank": {
+                  "type": "integer",
+                  "description": "1 至 12 的整数名次，每个名次只出现一次"
+                },
+                "explanation": {
+                  "type": "string",
+                  "description": "对现象发生原因的理论解释"
+                },
+                "discrepancy": {
+                  "type": "string",
+                  "description": "解释与事实不符之处"
+                },
+                "rationale": {
+                  "type": "string",
+                  "description": "排序理由"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
